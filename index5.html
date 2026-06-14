@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style5.css">
+    <link rel="stylesheet" href="fontawesome-free-6.4.2-web/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+
+<body>
+
+    <header class="header">
+
+        <div class="logo">
+            Tourstore
+        </div>
+
+        <nav class="navbar">
+
+            <a href="index.html">Home</a>
+            <a href="index2.html">Our Stores</a>
+            <a href="index3.html">Culture & Experiences</a>
+            <a href="index4.html">Blog</a>
+            <a href="index5.html">Contact</a>
+
+        </nav>
+
+        <div class="right-side">
+
+
+            <div class="language-box">
+
+                <button class="lang-btn" id="langBtn">
+                    EN
+                    <span>▲</span>
+                </button>
+
+                <div class="dropdown" id="dropdown">
+                    <p>EN</p>
+                    <p>ES</p>
+                </div>
+
+            </div>
+
+
+            <a href="#" class="explore-btn">
+                Explore Mexico
+            </a>
+
+        </div>
+
+    </header>
+
+    <main>
+        <section class="contact-section">
+            <h1>Contact Us</h1>
+            <p>We're here to help you. Send us a message and we'll respond soon.</p>
+        </section>
+        <br>
+
+        <div class="container">
+            <div class="contact-form-container">
+                <h2>Send us a message</h2>
+                <p>Fill out the form and we'll get in touch with you</p>
+
+                <form id="contactForm">
+                    <div class="row">
+                        <div class="input-group">
+                            <label>Full name *</label>
+                            <input type="text" required>
+                        </div>
+                        <div class="input-group">
+                            <label>Email address *</label>
+                            <input type="email" required>
+                        </div>
+                    </div>
+
+                    <div class="row">
+                        <div class="input-group">
+                            <label>Phone</label>
+                            <input type="tel">
+                        </div>
+                        <div class="input-group">
+                            <label>Store of interest</label>
+                            <select>
+                                <option value="">Select a store</option>
+                                <option value="cancun">Cancun Centro</option>
+                                <option value="playa">Playa del Carmen</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Subject</label>
+                        <input type="text">
+                    </div>
+
+                    <div class="input-group">
+                        <label>Message *</label>
+                        <textarea rows="5" required></textarea>
+                    </div>
+
+                    <button type="submit" class="send-btn"><i class="fa-brands fa-telegram"></i>    Send message</button>
+                </form>
+            </div>
+
+            <div class="contact-info-container">
+                <div class="info-card main-info">
+                    <h3>Contact Information</h3>
+                    <p>Find the store closest to you</p>
+
+                    <div class="info-item">
+                        <i class="fas fa-phone-alt"></i>
+                        <div>
+                            <strong>General Phone</strong>
+                            <span>+52 998 123 4567</span>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <strong>General Email</strong>
+                            <span>info@turistore.com</span>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <strong>Business Hours</strong>
+                            <span>Monday to Sunday: 9:00 AM - 10:00 PM</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="locations-list">
+                    <h3>Our Locations</h3>
+
+                    <div class="location-card">
+                        <h4>Turistore Cancún Centro</h4>
+                        <p><em class="fas fa-map-marker-alt"></em> Av. Tulum #123, Centro, Cancun, Q.R.</p>
+                        <p><em class="fas fa-phone"></em> +52 998 123 4567</p>
+                        <p><em class="fas fa-envelope"></em> cancun@turistore.com</p>
+                    </div>
+
+                    <div class="location-card">
+                        <h4>Turistore Playa del Carmen</h4>
+                        <p><em class="fas fa-map-marker-alt"></em> 5ta Avenida #456, Playa del Carmen, Q.R.</p>
+                        <p><em class="fas fa-phone"></em> +52 984 234 5678</p>
+                        <p><em class="fas fa-envelope"></em> playa@turistore.com</p>
+                    </div>
+
+                    <div class="location-card">
+                        <h4>Turistore Cozumel</h4>
+                        <p><em class="fas fa-map-marker-alt"></em> Av. Rafael E. Melgar #789, Cozumel, Q.R.</p>
+                        <p><em class="fas fa-phone"></em> +52 987 345 6789</p>
+                        <p><em class="fas fa-envelope"></em> cozumel@turistore.com</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </section>
+
+
+        <section class="map-section">
+            <div class="header-content">
+                <h2>Find Us on the Map</h2>
+                <p>Visit any of our stores in Quintana Roo</p>
+            </div>
+
+            <div class="map-banner">
+                <div class="overlay-box">
+                    <h3>Our 4 Locations</h3>
+                    <p>Cancun • Playa del Carmen • Cozumel • Tulum</p>
+                </div>
+            </div>
+        </section>
+
+        
+        <br>
+
+        <footer class="main-footer">
+            <div class="footer-container">
+                <div class="footer-brand">
+                    <div class="logo-box">Turistore</div>
+                    <p>Your destination for authentic Mexican experiences</p>
+                    <div class="social-icons">
+                        <i class="fab fa-instagram"></i>
+                        <i class="fab fa-facebook-f"></i>
+                        <i class="fab fa-tiktok"></i>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <h3>About Us</h3>
+                    <ul>
+                        <li><a href="#">Our Story</a></li>
+                        <li><a href="#">Mission & Vision</a></li>
+                        <li><a href="#">Work with Us</a></li>
+                        <li><a href="#">Suppliers</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h3>Help</h3>
+                    <ul>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Terms & Conditions</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Support</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h3>Contact</h3>
+                    <p>Av. Tulum #123, Centro, Cancún, Q.R.</p>
+                    <p>+52 998 123 4567</p>
+                    <p>info@turistore.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Grupo Turistore. All rights reserved.</p>
+                <nav class="bottom-nav">
+                    <a href="#">Home</a>
+                    <a href="#">Our Stores</a>
+                    <a href="#">Culture & Experiences</a>
+                    <a href="#">Blog</a>
+                    <a href="#">Contact</a>
+                </nav>
+            </div>
+        </footer>
+
+
+        <script src="script5.js"></script>
+</body>
+
+</html>
